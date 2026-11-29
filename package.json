@@ -38,7 +38,7 @@
   "type": "module",
   "dependencies": {
     "@homebridge/plugin-ui-utils": "2.3.0",
-    "node-forge": "1.4.3",
+    "node-forge": "1.4.4",
     "proper-lockfile": "^4.1.2",
     "qrcode": "1.5.4"
   },
